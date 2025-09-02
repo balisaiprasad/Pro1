@@ -3,7 +3,7 @@ pipeline{
     stages{
         stage('checkout the code from github'){
             steps{
-                 git url: 'https://github.com/balisaiprasad/Pro1/'
+                 git branch: 'main', url: 'https://github.com/balisaiprasad/Pro1/'
                  echo 'github url checkout'
             }
         }
